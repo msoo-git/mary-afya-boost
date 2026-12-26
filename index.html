@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Mary Afya Boost | Greenworld Supplements in Kenya</title>
+
+<meta name="description" content="Shop Greenworld supplements at Mary Afya Boost. Explore Spirulina, Fish Oil, Zinc, Multivitamins and more. Based in Nyeri, Kenya.">
+
+<meta name="keywords" content="Greenworld supplements Kenya, Greenworld products Nyeri, Spirulina Kenya, Fish Oil Kenya, Zinc supplements Kenya">
+
+<meta name="author" content="Mary Afya Boost">
+
+<meta name="robots" content="index, follow">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="description" content="Mary Afya Boost is your online wellness shop in Kenya, offering Greenworld wellness products and nutritional supplements. Explore our product range and shop conveniently online.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mary Afya Boost | Online Wellness Shop">
+    <meta property="og:description" content="Explore wellness products at Mary Afya Boost.">
+    <meta property="og:image" content="YOUR_WEBSITE_IMAGE_URL">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <div class="logo">
+            MARY <span>AFYA BOOST</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" onclick="showCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <!-- Homepage Banner -->
+    <section class="hero" id="home">
+        <div>
+          <video class="family-video" autoplay controls loop playsinline>
+    <source src="images/vida.mp4" type="video/mp4">
+</video>
+
+<p class="video-caption">
+  Healthy families start with healthy choices. 
+  <br>
+  Mary Afya Boost – Supporting healthier living, one family at a time.
+</p>
+            <h1>Welcome to Mary Afya Boost</h1>
+
+            <p>
+                Discover Greenworld wellness products
+                for your everyday lifestyle.
+            </p>
+
+            <a href="#products" class="shop-button">
+                Shop Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+
+        <h2>Our Products</h2>
+
+        <p>Explore our Greenworld product collection.</p>
+
+        <div class="product-container" id="product-list">
+            <!-- Products will appear here using JavaScript -->
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Mary Afya Boost</h2>
+
+        <p>
+            We provide access to Greenworld wellness products
+            and help customers make informed purchasing choices.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>We are happy to assist with your orders.</p>
+
+        <p>Phone: 0798154949</p>
+        <p>Email: msoomary161@gmail.com</p>
+    </section>
+
+    <!-- Shopping Cart -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+
+            <button class="close-button" onclick="closeCart()">
+                ×
+            </button>
+
+            <h2>Your Shopping Cart</h2>
+
+            <div id="cart-items"></div>
+
+            <h3>Total: <span id="cart-total">KSh 0</span></h3>
+
+            <button onclick="checkout()" class="shop-button">
+                Proceed to Checkout
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Checkout -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+
+            <button class="close-button" onclick="closeCheckout()">
+                ×
+            </button>
+
+            <h2>Customer Checkout</h2>
+
+            <form id="checkout-form">
+
+                <input type="text" id="customer-name"
+                    placeholder="Your full name" required>
+
+                <input type="tel" id="customer-phone"
+                    placeholder="M-Pesa phone number" required>
+
+                <textarea id="customer-address"
+                    placeholder="Delivery address or collection details"
+                    required></textarea>
+
+                <label for="delivery-method">Delivery method</label>
+
+                <select id="delivery-method" required>
+                    <option value="">Choose delivery method</option>
+                    <option value="Collection">Customer collection</option>
+                    <option value="Delivery">Home/office delivery</option>
+                </select>
+
+                <p>Payment method: M-Pesa</p>
+                <p id="delivery-fee">Delivery fee: KSh 0</p>
+                <p id="delivery-note"></p>
+                <p id="checkout-total">Order total: KSh 0</p>   
+
+                <button type="submit" class="shop-button">
+                    Place Order
+                </button>
+
+            </form>
+
+            <div id="order-message"></div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Mary Afya Boost. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
